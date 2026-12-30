@@ -1,0 +1,27 @@
+# Cache et fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Éditeurs / IDE
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement et secrets éventuels
+.env
+
+# Logs et listes locales (si tu ajoutes une wordlist ou des tests locaux)
+*.log
+*.local.txt
+
+#fichiers de mots de passe
+*.txt
